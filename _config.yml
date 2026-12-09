@@ -23,10 +23,10 @@ defaults:
       path: ""
     values:
       image:
-        path: /assets/social/research.png
+        path: /assets/social/home.png
         width: 1200
         height: 630
-        alt: "Dario Fumarola, AI research and engineering. A junction diagram compares a shortcut past a ghost with a longer detour."
+        alt: "Dario Fumarola, Forward Deployed Engineer at AWS and AI researcher, standing by a wooden staircase."
   # Keep verification and superseded files accessible, but omit them from the sitemap.
   - scope:
       path: "googled50c889beab6e79c.html"
