@@ -103,7 +103,7 @@ last_modified_at: 2026-10-16
 
 <div class="xp-item">
 <h3>Columbia University</h3>
-<p class="xp-org">Master of Science in Computer Science &middot; starting January 2027</p>
+<p class="xp-org">Master of Science in Computer Science &middot; 2027–</p>
 </div>
 
 <div class="xp-item">
