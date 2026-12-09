@@ -102,6 +102,11 @@ last_modified_at: 2026-10-16
 <h2 id="education">Education</h2>
 
 <div class="xp-item">
+<h3>Columbia University</h3>
+<p class="xp-org">Master of Science in Computer Science &middot; starting January 2027</p>
+</div>
+
+<div class="xp-item">
 <h3>Washington and Lee University</h3>
 <p class="xp-org">Bachelor's degree in Computer Science and Mathematics &middot; 2019–2023</p>
 <p>Undergraduate research on numerical methods for nonlinear differential equations.</p>
@@ -109,4 +114,4 @@ last_modified_at: 2026-10-16
 
 </section>
 </div>
-<p class="header-updated">Last updated: October 2026</p>
+<p class="header-updated">Last updated: December 2026</p>
